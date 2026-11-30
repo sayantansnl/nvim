@@ -12,11 +12,9 @@ return {
 			"typescript",
 			"javascript",
 			"go",
-			"rust",
 			"odin",
 			"lua",
 			"css",
-			"svelte",
 		})
 
 		vim.api.nvim_create_autocmd("FileType", {
@@ -27,11 +25,9 @@ return {
 				"javascriptreact",
 				"javascript",
 				"go",
-				"rust",
 				"odin",
 				"lua",
 				"css",
-				"svelte",
 			},
 			callback = function()
 				pcall(vim.treesitter.start)
