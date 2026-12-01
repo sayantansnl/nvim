@@ -1,8 +1,14 @@
 return {
-	"EdenEast/nightfox.nvim",
+	"rose-pine/neovim",
 	priority = 1000,
 	lazy = false,
 	config = function()
-		vim.cmd([[colorscheme nordfox]])
+		require("rose-pine").setup({
+			variant = "moon",
+			styles = {
+				italic = false,
+			},
+		})
+		vim.cmd([[colorscheme rose-pine]])
 	end,
 }
