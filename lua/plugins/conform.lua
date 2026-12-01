@@ -5,6 +5,7 @@ return {
 	opts = function()
 		local js = { "eslint_d", "prettier" }
 		local go = { "goimports", "gofumpt", "goimports-reviser" }
+		local python = { "ruff_fix", "ruff_format", "ruff_organize_imports" }
 
 		return {
 			formatters_by_ft = {
@@ -20,6 +21,7 @@ return {
 				markdown = { "prettier" },
 				lua = { "stylua" },
 				odin = { "odinfmt" },
+				python = python,
 			},
 
 			format_on_save = {

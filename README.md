@@ -1,6 +1,6 @@
 # Neovim configuration
 
-My personal Neovim configuration focused on TypeScript, Go, and Odin development.
+My personal Neovim configuration focused on TypeScript, Go, and Python development (Also Odin).
 
 The goal is to keep the editor lightweight while providing the features of a modern IDE like LSP, autocompletion,
 syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. without using a distro.
@@ -10,6 +10,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - **LSP** support
   - TypeScript/JavaScript
   - Go
+  - Python
   - Odin
   - Docker
 
@@ -27,6 +28,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - Git
 - Node.js
 - npm
+- python version 3.14.4
 - A C compiler for treesitter(ex: clang or LLVM)
 
 Some language-specific tools are installed through Mason or their respective package managers.

@@ -15,6 +15,7 @@ return {
 			"odin",
 			"lua",
 			"css",
+			"python",
 		})
 
 		vim.api.nvim_create_autocmd("FileType", {
@@ -28,6 +29,7 @@ return {
 				"odin",
 				"lua",
 				"css",
+				"python",
 			},
 			callback = function()
 				pcall(vim.treesitter.start)

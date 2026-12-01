@@ -6,5 +6,6 @@ return {
 		require("plugins.lsp.tailwindcss")
 		require("plugins.lsp.ols")
 		require("plugins.lsp.docker")
+		require("plugins.lsp.basedpyright")
 	end,
 }
