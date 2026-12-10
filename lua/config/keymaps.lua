@@ -31,3 +31,4 @@ end, {
 })
 
 vim.keymap.set("n", "gd", vim.lsp.buf.definition, { desc = "LSP Go to definition" })
+vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
