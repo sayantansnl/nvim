@@ -28,7 +28,6 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
   - Bufferline (self-explanatory)
   - Noice (UI for notifications)
   - Alpha (Opening dashboard)
-  - Neoscroll (Smooth scrolling)
 
 ## Requirements
 
