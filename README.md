@@ -22,6 +22,11 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - **Lualine** for status line
 - **Neotree** for filetree
 
+- **Shameless** addons
+  - Bufferline (self-explanatory)
+  - Noice (UI for notifications)
+  - Alpha (Opening dashboard)
+
 ## Requirements
 
 - Neovim `0.11+`
