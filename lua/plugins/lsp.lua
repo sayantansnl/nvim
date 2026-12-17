@@ -7,5 +7,6 @@ return {
 		require("plugins.lsp.ols")
 		require("plugins.lsp.docker")
 		require("plugins.lsp.basedpyright")
+		require("plugins.lsp.lua_ls")
 	end,
 }
