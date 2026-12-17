@@ -10,3 +10,7 @@ opt.smartcase = true
 
 opt.splitright = true
 opt.splitbelow = true
+
+opt.fillchars = {
+	eob = " ",
+}
