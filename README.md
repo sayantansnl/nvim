@@ -1,5 +1,6 @@
-<img width="1470" height="956" alt="Screenshot" src="https://github.com/user-attachments/assets/dd8ae0e8-4d3c-4ac6-9465-80d31a3b45e7" />
 # Neovim configuration
+
+<img width="1470" height="956" alt="Screenshot" src="https://github.com/user-attachments/assets/dd8ae0e8-4d3c-4ac6-9465-80d31a3b45e7" />
 
 My personal Neovim configuration focused on TypeScript, Go, and Python development (Also Odin).
 
