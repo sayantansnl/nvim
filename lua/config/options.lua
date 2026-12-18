@@ -14,3 +14,6 @@ opt.splitbelow = true
 opt.fillchars = {
 	eob = " ",
 }
+
+opt.cursorline = true
+opt.termguicolors = true

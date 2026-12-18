@@ -28,6 +28,8 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
   - Bufferline (self-explanatory)
   - Noice (UI for notifications)
   - Alpha (Opening dashboard)
+  - Modicator (Line number highlighting)
+  - Cursorword (Word highlighting)
 
 ## Requirements
 
