@@ -47,7 +47,8 @@ Some language-specific tools are installed through Mason or their respective pac
 ## Installation
 
 - Install Neovim. [Follow the instructions here](https://neovim.io/doc/install/)
-- Clone this repository `git clone https://github.com/sayantansnl/nvim-config`
+- Make a backup of your config if it exists.
+- Clone this repository into `~/.config/` `git clone https://github.com/sayantansnl/nvim ~/.config/nvim`
 - Then start Neovim. `nvim`
 
 The configuration will install the plugins on the first launch.
