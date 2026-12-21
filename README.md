@@ -30,6 +30,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
   - Alpha (Opening dashboard)
   - Modicator (Line number highlighting)
   - Cursorword (Word highlighting)
+  - Persistence (For saving sessions)
 
 ## Requirements
 

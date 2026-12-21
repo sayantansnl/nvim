@@ -40,6 +40,12 @@ return {
 		dashboard.section.header.opts.position = "center"
 		dashboard.section.buttons.opts.position = "center"
 		dashboard.section.footer.opts.position = "center"
+		vim.keymap.set("n", "<leader>sl", function()
+			require("persistence").load({ last = true })
+		end, { desc = "Restore last session" })
+		vim.keymap.set("n", "<leader>sd", function()
+			require("persistence").stop()
+		end, { desc = "Don't save current session" })
 		alpha.setup(dashboard.config)
 	end,
 }
