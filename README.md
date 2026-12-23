@@ -23,15 +23,14 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - **Lazy** for plugin management
 - **Lualine** for status line
 - **Neotree** for filetree
+- **Harpoon** for quick buffer switching
 
 - **Shameless** addons
-  - Bufferline (self-explanatory)
   - Noice (UI for notifications)
   - Alpha (Opening dashboard)
   - Modicator (Line number highlighting)
   - Cursorword (Word highlighting)
   - Persistence (For saving sessions)
-  - Smearcursor (Cursor animation)
 
 ## Requirements
 
