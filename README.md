@@ -23,6 +23,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - **Lazy** for plugin management
 - **Lualine** for status line
 - **Neotree** for filetree
+- **Telescope** for file exploration and buffer switching
 - **Harpoon** for quick buffer switching
 
 - **Shameless** addons
