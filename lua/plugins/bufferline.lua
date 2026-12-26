@@ -19,6 +19,11 @@ return {
 				end,
 			},
 			-- highlights = require("rose-pine.plugins.bufferline"),
+			highlights = {
+				close_button = { fg = "#ff0000" },
+				close_button_visible = { fg = "#ff0000" },
+				close_button_selected = { fg = "#ff0000" },
+			},
 		})
 		vim.keymap.set("n", "<Tab>", "<Cmd>BufferLineCycleNext<CR>")
 		vim.keymap.set("n", "<S-Tab>", "<Cmd>BufferLineCyclePrev<CR>")

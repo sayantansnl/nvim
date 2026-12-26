@@ -107,42 +107,40 @@ return {
 			},
 		},
 		{
-			"sainnhe/gruvbox-material",
+			"shatur/neovim-ayu",
+			name = "ayu",
 			lazy = false,
 			priority = 1000,
-			name = "gruvbox-material",
 			config = function()
-				vim.g.gruvbox_material_enable_italic = false
-				vim.g.gruvbox_material_background = "hard"
-				vim.g.gruvbox_material_foreground = "material"
-				vim.cmd.colorscheme("gruvbox-material")
+				vim.cmd([[colorscheme ayu-mirage]])
 			end,
 		},
 		{
-			"thesimonho/kanagawa-paper",
-			branch = "neovim",
+			"rebelot/kanagawa.nvim",
+			name = "kanagawa",
 			lazy = false,
 			priority = 1000,
-			opts = {},
 			config = function()
-				vim.cmd([[colorscheme kanagawa-paper-ink]])
+				vim.cmd([[colorscheme kanagawa-wave]])
 			end,
 		},
 		{
-			"sainnhe/edge",
+			"dgox16/oldworld.nvim",
 			lazy = false,
 			priority = 1000,
-			config = function()
-				vim.g.edge_enable_italic = false
-				vim.g.edge_style = "aura"
-				vim.cmd.colorscheme("edge")
-			end,
 		},
-		{ "alexmozaidze/palenight.nvim" },
+		{ "tiagovla/tokyodark.nvim" },
 	},
 	config = function()
 		require("fkthemes").setup({
-			themes = { "rose-pine", "tokyonight", "gruvbox-material", "kanagawa-paper", "edge", "palenight" },
+			themes = {
+				"rose-pine",
+				"tokyonight",
+				"tokyodark",
+				"ayu",
+				"kanagawa",
+				"oldworld",
+			},
 			default_theme = "rose-pine",
 			transparent_background = false,
 		})
