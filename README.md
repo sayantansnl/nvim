@@ -27,6 +27,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
 - **Harpoon** for quick buffer switching
 
 - **Shameless** addons
+  - Bufferline (self-explanatory)
   - Noice (UI for notifications)
   - Alpha (Opening dashboard)
   - Modicator (Line number highlighting)

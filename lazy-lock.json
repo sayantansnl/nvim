@@ -1,6 +1,7 @@
 {
   "alpha-nvim": { "branch": "main", "commit": "764cb9e230ac64c22074085a89dfc2b59ef42ea0" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
+  "bufferline.nvim": { "branch": "main", "commit": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3" },
   "conform.nvim": { "branch": "master", "commit": "d016443b1275c990cb7b278777e1129ee403191f" },
   "edge": { "branch": "master", "commit": "b0b2253c256df7b1fb446b91e62302e994b53b81" },
   "fkthemes.nvim": { "branch": "main", "commit": "b412b46d164a0c970b39f62bf357db1bb2c8b407" },
