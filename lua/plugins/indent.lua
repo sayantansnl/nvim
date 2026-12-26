@@ -14,7 +14,4 @@ return {
 			remove_blankline_trail = true,
 		},
 	},
-	config = function()
-		require("ibl").setup()
-	end,
 }
