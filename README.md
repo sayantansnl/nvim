@@ -32,6 +32,7 @@ syntax highlighting, formatting, diagnostics, Git integration, filetree, etc. wi
   - Modicator (Line number highlighting)
   - Cursorword (Word highlighting)
   - Persistence (For saving sessions)
+  - Fkthemes (Colorscheme switcher)
 
 ## Requirements
 
