@@ -160,7 +160,7 @@ return {
 			lazy = false,
 			priority = 1000,
 			config = function()
-				vim.cmd([[colorscheme vaporwave]])
+				vim.cmd([[colorscheme onedark]])
 			end,
 		},
 	},
@@ -168,11 +168,18 @@ return {
 		require("fkthemes").setup({
 			themes = {
 				"rose-pine",
+				"rose-pine-moon",
 				"tokyonight",
+				"tokyonight-night",
+				"tokyonight-storm",
 				"ayu",
-				"kanagawa",
+				"ayu-dark",
+				"kanagawa-wave",
+				"kanagawa-dragon",
 				"oldworld",
 				"onedark",
+				"onedark_vivid",
+				"vaporwave",
 			},
 			default_theme = "rose-pine",
 			transparent_background = false,
