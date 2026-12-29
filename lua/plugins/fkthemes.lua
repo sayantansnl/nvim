@@ -163,16 +163,18 @@ return {
 				vim.cmd([[colorscheme onedark]])
 			end,
 		},
+		{ "alexmozaidze/palenight.nvim" },
 	},
 	config = function()
 		require("fkthemes").setup({
 			themes = {
-				"rose-pine",
+				"palenight",
+				"rose-pine-main",
 				"rose-pine-moon",
 				"tokyonight",
 				"tokyonight-night",
 				"tokyonight-storm",
-				"ayu",
+				"ayu-mirage",
 				"ayu-dark",
 				"kanagawa-wave",
 				"kanagawa-dragon",
@@ -181,7 +183,7 @@ return {
 				"onedark_vivid",
 				"vaporwave",
 			},
-			default_theme = "rose-pine",
+			default_theme = "rose-pine-main",
 			transparent_background = false,
 		})
 	end,
