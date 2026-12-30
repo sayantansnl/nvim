@@ -164,11 +164,24 @@ return {
 			end,
 		},
 		{ "alexmozaidze/palenight.nvim" },
+		{
+			"kcayme/bearded-arc.nvim",
+			lazy = false,
+			priority = 1000,
+			opts = {},
+		},
+		{
+			"eldritch-theme/eldritch.nvim",
+			lazy = false,
+			priority = 1000,
+			opts = {},
+		},
 	},
 	config = function()
 		require("fkthemes").setup({
 			themes = {
 				"palenight",
+				"bearded-arc",
 				"rose-pine-main",
 				"rose-pine-moon",
 				"tokyonight",
@@ -176,6 +189,7 @@ return {
 				"tokyonight-storm",
 				"ayu-mirage",
 				"ayu-dark",
+				"eldritch",
 				"kanagawa-wave",
 				"kanagawa-dragon",
 				"oldworld",
